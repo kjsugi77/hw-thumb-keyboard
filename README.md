@@ -14,6 +14,7 @@
 │   └── 11button_keyboard.kicad_pcb   # 専用プリント基板（KiCad）
 └── images/
     ├── attach-concept-diagram.png    # 装着イメージ
+    ├── cap-comparison-diagram.png    # タクトスイッチキャップ比較図
     ├── keymap-basic.png              # 単独・長押しのキー配置
     ├── keymap-ctrl.png               # D6同時押しのショートカット配置
     ├── photo-pcb-xiao.png            # 基板とマイコンの写真
@@ -63,5 +64,5 @@ https://creativecommons.org/licenses/by-nc/4.0/deed.ja
 ## 関連リンク
 
 - GitHub：https://github.com/kjsugi77/hw-thumb-keyboard
-- ProtoPedia：（公開後にURLを記入）
+- ProtoPedia：https://protopedia.net/prototype/11376
 - ポートフォリオ：https://kjsugi77.github.io/
